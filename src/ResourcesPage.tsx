@@ -70,6 +70,7 @@ import bulletin3 from './img/articles/bulletin3.jpeg';
 import bulletin4 from './img/articles/bulletin4.jpeg';
 import bulletin5 from './img/articles/bulletin5.jpeg';
 import bulletin6 from './img/articles/bulletin6.jpeg';
+import bulletin7 from './img/articles/bulletin7.jpeg';
 
 import jcVeterans1 from './img/articles/jcVeterans1.jpeg';
 import jcVeterans2 from './img/articles/jcVeterans2.jpeg';
@@ -662,6 +663,16 @@ const ARTICLES: ArticleEntry[] = [
     link:      'https://jccabulletin-geppo.ca/the-japanese-canadian-soldiers-of-the-first-world-war-and-the-fight-to-win-the-vote/',
     excerpt:   'On July 9, 2007, I submitted a nomination to the Historic Sites and Monuments Board of Canada regarding the Japanese Canadian soldiers of WW I. In early August 2011, I received a letter from The Honourable Peter Kent, Minister of the Environment, advising me that he has officially designated the "Japanese Canadian Soldiers of the First World War and the Fight to Win the Vote" a national historic event.',
     img:       bulletin6,
+  },
+  {
+    source:    'The Bulletin',
+    sourceUrl: 'https://jccabulletin-geppo.ca/',
+    title:     'Former Goalie Remembers Internment Camp Hockey',
+    author:    'Editor',
+    date:      'January 25, 2013',
+    link:      'https://jccabulletin-geppo.ca/former-goalie-remembers-internment-camp-hockey/',
+    excerpt:   'John Onizuka admitted he was very surprised to be honoured at the 50th anniversary celebration last year of the Canadian Japanese Hockey League. At 85, the retired pharmacist was a long way from his hockey-playing days in Greenwood, BC. He was 14 years of age at the time when he and his family were among the 1,200 Japanese Canadians uprooted from their homes in Vancouver and interned at the then ghost-town of Greenwood.',
+    img:       bulletin7,
   },
   {
     source:    'Discover Nikkei',
