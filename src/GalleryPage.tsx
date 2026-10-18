@@ -350,6 +350,7 @@ import visitors_36  from './img/gallery/visitors/visitors_36.jpg';
 import visitors_37  from './img/gallery/visitors/visitors_37.jpg';
 import visitors_38  from './img/gallery/visitors/visitors_38.jpg';
 import visitors_39  from './img/gallery/visitors/visitors_39.jpg';
+import visitors_40  from './img/gallery/visitors/visitors_40.jpg';
 
 import food_1  from './img/gallery/food/food_1.jpg';
 import food_2  from './img/gallery/food/food_2.jpg';
@@ -1197,6 +1198,11 @@ const VISITORS4_IMAGES: GalleryImage[] = [
     alt: 'American friends',
     caption: <>American friends came to visit.  Sylvia’s third visit but friend’s Teresa’s first from Idaho.</>,
   },
+  {
+    src: visitors_40,
+    alt: 'Ian Hanomansing at Nikkei Legacy Park',
+    caption: <>A famous CBC journalist paid a surprise visit just days before the garden’s grand opening in JULY OF 2025.</>,
+  }
 ];
 
 const MISC_IMAGES: GalleryImage[] = [
