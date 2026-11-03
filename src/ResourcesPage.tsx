@@ -55,6 +55,7 @@ import discover51 from './img/articles/discover51.jpeg';
 import discover52 from './img/articles/discover52.jpeg';
 import discover53 from './img/articles/discover53.jpeg';
 import discover54 from './img/articles/discover54.jpeg';
+import discover55 from './img/articles/discover55.jpeg';
 
 import legacies1   from './img/articles/legacies1.jpeg';
 import legacies2 from './img/articles/legacies2.jpeg';
@@ -853,6 +854,17 @@ const ARTICLES: ArticleEntry[] = [
     link:      'https://www.dnews.com/opinion/opinion-why-are-we-picking-a-fight-with-canada-4e8fc0fa/',
     excerpt:   'I learned much of this from Chuck Tasaka, caretaker of a tiny city park dedicated to the memory and history of the internment. Chuck was born in Greenwood after his parents were sent there in the spring of 1942. Now 81, he lives in Vancouver most of the year but tends the park and guides tourists during summer months.',
     img:       dailyNews,
+  },
+  
+  {
+    source:    'Discover Nikkei',
+    sourceUrl: 'https://discovernikkei.org/',
+    title:     'Nikkei Legacy Park Transforms Greenwood',
+    author:    'Chuck Tasaka',
+    date:      'November 1, 2026',
+    link:      'https://discovernikkei.org/en/journal/2026/11/1/nikkei-legacy-park/',
+    excerpt:   'A local fellow walking past Nikkei Legacy Park stopped to tell me that the Greenwood Nikkei Memorial Garden has transformed Greenwood in a big way. I was flattered by his compliment, but my response was that I just try to maintain the park daily.',
+    img:       discover55,
   },
 ];
 
