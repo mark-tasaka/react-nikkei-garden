@@ -6,6 +6,7 @@ import HomePage from './HomePage';
 import MediaPage from './MediaPage';
 import GalleryPage from './GalleryPage';
 import ResourcesPage from './ResourcesPage';
+import ContactPage from './ContactPage';
 import Header from './inc/Header';
 import Footer from './inc/Footer';
 import ScrollToTop from './ScrollToTop';   // ← new
@@ -32,6 +33,7 @@ function App(): React.ReactElement {
         <Route path="/media"     element={<AppShell><MediaPage /></AppShell>} />
         <Route path="/gallery"   element={<AppShell><GalleryPage /></AppShell>} />
         <Route path="/resources" element={<AppShell><ResourcesPage /></AppShell>} />
+        <Route path="/contact"   element={<AppShell><ContactPage /></AppShell>} />
       </Routes>
     </Router>
   );

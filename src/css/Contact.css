@@ -1,0 +1,135 @@
+/* src/css/Contact.css */
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&display=swap');
+
+/* =====================================================
+   Contact Page — mirrors Gallery.css / Media.css palette
+   ===================================================== */
+.contact-page {
+  background-color: #f0ebe6;
+  min-height: 100vh;
+  padding: 40px 0 40px;
+}
+
+.contact-title {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: #1a1210;
+  text-align: center;
+  margin: 0 0 32px;
+}
+
+/* =====================================================
+   Card
+   ===================================================== */
+.contact-card {
+  background: #ffffff;
+  border-radius: 6px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.15);
+  max-width: 760px;
+  margin: 0 20px;
+  padding: 28px 24px 32px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Centre the card on wide screens while keeping the 20px
+   side gutter on narrow ones (same pattern as .media-grid) */
+@media (min-width: 800px) {
+  .contact-card {
+    margin: 0 auto;
+  }
+}
+
+.contact-text {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #5b4f49;
+  line-height: 1.7;
+  margin: 0 0 24px;
+  text-align: left;
+}
+
+/* =====================================================
+   Email reveal + actions
+   ===================================================== */
+.contact-actions {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.contact-email {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 16px;
+  font-weight: 700;
+  color: #B8322A;
+  text-decoration: none;
+  transition: color 0.2s ease;
+  word-break: break-all;
+}
+
+.contact-email:hover {
+  color: #85231E;
+}
+
+/* Same red gradient as .hero-btn */
+.contact-btn {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  background: linear-gradient(to right, #B8322A, #85231E);
+  border: none;
+  border-radius: 8px;
+  padding: 12px 28px;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.25);
+  transition: opacity 0.2s ease;
+}
+
+.contact-btn:hover {
+  opacity: 0.88;
+}
+
+.contact-btn--secondary {
+  background: #ffffff;
+  color: #5b4f49;
+  border: 1px solid #c8bfb8;
+  box-shadow: none;
+  padding: 10px 20px;
+}
+
+/* =====================================================
+   Responsive
+   ===================================================== */
+@media (max-width: 768px) {
+  .contact-page {
+    min-height: unset;
+    padding: 28px 0 28px;
+  }
+
+  .contact-title {
+    font-size: 18px;
+    margin-bottom: 24px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-title {
+    font-size: 16px;
+  }
+
+  .contact-card {
+    padding: 20px 16px 24px;
+  }
+
+  .contact-text {
+    font-size: 13px;
+  }
+}

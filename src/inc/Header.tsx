@@ -57,6 +57,12 @@ const NavLinks: React.FC<NavLinksProps> = ({ onLinkClick, includeGreenwood = fal
         onClick={onLinkClick}
       >Resources</NavLink>
     </li>
+    <li>
+      <NavLink to="/contact"
+        className={({ isActive }) => isActive ? 'nav-link nav-link--active' : 'nav-link'}
+        onClick={onLinkClick}
+      >Contact</NavLink>
+    </li>
     {includeGreenwood && (
       <li>
         

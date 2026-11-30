@@ -59,10 +59,10 @@ const Footer: React.FC = () => {
               >Gallery</NavLink>
             </li>
             <li>
-              <NavLink to="/resources"
+              <NavLink to="/contact"
                 className={({ isActive }) =>
                   isActive ? 'footer-link footer-link--active' : 'footer-link'}
-              >Resources</NavLink>
+              >Contact</NavLink>
             </li>
             <li>
               <a href="https://www.greenwoodcity.com/" target="_blank"
