@@ -61,12 +61,12 @@ const VIDEOS: VideoEntry[] = [
     title: 'Drone Captured Video of Nikkei Legacy Park',
     description: 'An aerial tour of Nikkei Legacy Park and the City of Greenwood, captured, filmed, and produced by Aaron Oye.',
   },
-  {
-    source: 'youtube',
-    embedId: 'cblvugIloOc',
-    title: 'How 148 Japanese - Canadians Fought for the Country That Jailed Them',
-    description: 'In 1945, Canada recruited 148 Japanese-Canadian men from the very internment camps where their families were imprisoned -  needing their language skills for intelligence work in Southeast Asia that the British Empire couldn\'t do without them. They interrogated prisoners, translated war crimes evidence, and helped prosecute Japanese commanders, then came home to find they were still classified as enemy aliens.',
-  },
+  // {
+  //   source: 'youtube',
+  //   embedId: 'cblvugIloOc',
+  //   title: 'How 148 Japanese - Canadians Fought for the Country That Jailed Them',
+  //   description: 'In 1945, Canada recruited 148 Japanese-Canadian men from the very internment camps where their families were imprisoned -  needing their language skills for intelligence work in Southeast Asia that the British Empire couldn\'t do without them. They interrogated prisoners, translated war crimes evidence, and helped prosecute Japanese commanders, then came home to find they were still classified as enemy aliens.',
+  // },
   {
     source: 'drive',
     embedId: '12T4wjoQHaqtE5-ufzO64o6A3tDd0WhWA',
@@ -80,12 +80,12 @@ const VIDEOS: VideoEntry[] = [
     description:
       "One of the best parts of my road trip to Manitoba and back was random stops, learning things and meeting fascinating people, like Chuck Tasaka. He was lovingly tending to the grounds at the Nikkei Legacy Park in Greenwood British Columbia when he saw my wife and me and asked if we had any questions. The official opening, by the way, is Sunday morning (July 20th). Of course the internment of Japanese Canadians was a terrible thing but I was interested to hear Chuck's perspective on what made Greenwood different. If you're ever driving through Greenwood, I highly recommend you stop and chat.",
   },
-  {
-    source: 'drive',
-    embedId: '1bQvFKnd7wCt0BdgXz2d4GvoUXzsfXwKk',
-    title: 'Miyazaki Legacy Project',
-    description: 'This is Nicole Whitely’s video on Jim Miyazaki family interned in Kaslo and later sent to Greenwood in 1945.  Greenwood segment starts at after the 35 minute mark.',
-  },
+  // {
+  //   source: 'drive',
+  //   embedId: '1bQvFKnd7wCt0BdgXz2d4GvoUXzsfXwKk',
+  //   title: 'Miyazaki Legacy Project',
+  //   description: 'This is Nicole Whitely’s video on Jim Miyazaki family interned in Kaslo and later sent to Greenwood in 1945.  Greenwood segment starts at after the 35 minute mark.',
+  // },
   {
   source: 'globalnews',
   embedId: '11852829',
@@ -93,9 +93,15 @@ const VIDEOS: VideoEntry[] = [
   description:
     'A Global News Morning segment for Asian Heritage Month covering the history of Japanese Canadians.',
 },
+  {
+    source: 'youtube',
+    embedId: 'sBZutQyCEgA',
+    title: 'For Grandma and Grandpa - The Miyazaki Legacy Project',
+    description: 'This documentary talks about my grandparents experiences as children during the internment of Japanese Canadians during WWII. Interviews were recorded during the Tomoshibi Bus Tour in July 2025. ',
+  },
 ];
 
-type MediaFilter = 'all' | 'nikkei' | 'greenwood' | 'internment' | 'asahi' | 'veterans';
+type MediaFilter = 'all' | 'nikkei' | 'greenwood' | 'internment' | 'asahi' /*| 'veterans'*/;
 
 const FILTER_BUTTONS: { key: MediaFilter; label: string }[] = [
   { key: 'all',        label: 'All' },
@@ -103,14 +109,14 @@ const FILTER_BUTTONS: { key: MediaFilter; label: string }[] = [
   { key: 'greenwood',  label: 'Greenwood' },
   { key: 'internment', label: 'JC Internment' },
   { key: 'asahi', label: 'Asahi Baseball' },
-  { key: 'veterans', label: 'JC Veterans' },
+  // { key: 'veterans', label: 'JC Veterans' },
 ];
 
 const NIKKEI_IDS = new Set(['0SerwWKTJPE', '1pWmTIX4NCM', 'DMTpp-iBr6a']);
 const GREENWOOD_IDS = new Set(['dQTcfId-sbw', '12T4wjoQHaqtE5-ufzO64o6A3tDd0WhWA']);
-const INTERNMENT_IDS = new Set(['M3wJgU67ZP8', 'QILO0XT-0eo', 'C8TQTuMqM9g', '1bQvFKnd7wCt0BdgXz2d4GvoUXzsfXwKk', '11852829']);
+const INTERNMENT_IDS = new Set(['M3wJgU67ZP8', 'QILO0XT-0eo', 'C8TQTuMqM9g', /*'1bQvFKnd7wCt0BdgXz2d4GvoUXzsfXwKk',*/ '11852829', 'sBZutQyCEgA']);
 const ASAHI_IDS = new Set(['zxBWg4zxTkQ', 'wBv-MYAf9P0']);
-const VETERANS_IDS = new Set(['cblvugIloOc']);
+// const VETERANS_IDS = new Set(['cblvugIloOc']);
 
 function matchesFilter(embedId: string, filter: MediaFilter): boolean {
   if (filter === 'all')        return true;
@@ -118,7 +124,7 @@ function matchesFilter(embedId: string, filter: MediaFilter): boolean {
   if (filter === 'greenwood')  return GREENWOOD_IDS.has(embedId);
   if (filter === 'internment') return INTERNMENT_IDS.has(embedId);
   if (filter === 'asahi') return ASAHI_IDS.has(embedId);
-  if (filter === 'veterans') return VETERANS_IDS.has(embedId);
+  // if (filter === 'veterans') return VETERANS_IDS.has(embedId);
   return false;
 }
 
