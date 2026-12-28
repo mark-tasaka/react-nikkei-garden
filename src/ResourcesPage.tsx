@@ -90,6 +90,8 @@ import exile from './img/articles/exileKirk.jpg';
 
 import dailyNews from './img/articles/dailyNews.jpeg';
 
+import richmondNews1 from './img/articles/richmondNews1.jpeg';
+
 const burton2024 = '/pdf/burton2024.pdf';
 const kirk2025 = '/pdf/kirk2025.pdf';
 
@@ -866,6 +868,16 @@ const ARTICLES: ArticleEntry[] = [
     excerpt:   'A local fellow walking past Nikkei Legacy Park stopped to tell me that the Greenwood Nikkei Memorial Garden has transformed Greenwood in a big way. I was flattered by his compliment, but my response was that I just try to maintain the park daily.',
     img:       discover55,
   },
+  {
+    source:    'Richmond News',
+    sourceUrl: 'https://www.richmond-news.com/',
+    title:     'Historic Steveston barbershop prepares for heritage makeover',
+    author:    'Will Johnson',
+    date:      'December 16, 2026',
+    link:      'https://www.richmond-news.com/local-news/historic-steveston-bc-barbershop-prepares-for-heritage-makeover-13122331',
+    excerpt:   'It’s not every day that history walks through the front door, but that’s what happened to Village Bikes’ owner Brett Martyniuk. Having run his business in a Steveston heritage destination for decades now, he’s become accustomed to getting periodic visits from the family of Arizo Tasaka, who first opened a barbershop within those walls in 1938.',
+    img:       richmondNews1,
+  },
 ];
 
 function truncateWords(text: string, maxWords: number): string {
@@ -908,7 +920,7 @@ type SortDir   = 'desc' | 'asc';
 
 const ArticlesPage: React.FC = () => {
   const [query,     setQuery]     = useState('');
-  const [filter, setFilter] = useState<'all' | 'Discover Nikkei' | 'Japanese Canadian Legacies' | 'Greenwood Nikkei' | 'The Bulletin' | 'Japanese Canadian Veterans' | 'Canadian Encyclopedia' | 'Books'| 'Daily News'  | 'PDF' | 'Google Docs' |'UBC'>('all');
+  const [filter, setFilter] = useState<'all' | 'Discover Nikkei' | 'Japanese Canadian Legacies' | 'Greenwood Nikkei' | 'The Bulletin' | 'Japanese Canadian Veterans' | 'Canadian Encyclopedia' | 'Books'| 'Daily News'  | 'PDF' | 'Google Docs' |'UBC' |'Richmond News'>('all');
   const [sortField, setSortField] = useState<SortField>('year');
   const [sortDir,   setSortDir]   = useState<SortDir>('desc');
 
@@ -951,7 +963,7 @@ const ArticlesPage: React.FC = () => {
 
       {/* ── Filter buttons ── */}
       <div className="articles-filter-wrapper">
-       {(['all', 'Discover Nikkei', 'Japanese Canadian Legacies', 'Greenwood Nikkei', 'The Bulletin', 'Japanese Canadian Veterans', 'Canadian Encyclopedia', 'Books', 'UBC', 'Daily News','PDF',  'Google Docs'] as const).map(f => (
+       {(['all', 'Discover Nikkei', 'Japanese Canadian Legacies', 'Greenwood Nikkei', 'The Bulletin', 'Japanese Canadian Veterans', 'Canadian Encyclopedia', 'Books', 'UBC', 'Daily News', 'Google Docs', 'Richmond News','PDF'] as const).map(f => (
           <button
             key={f}
             className={`articles-filter-btn${
@@ -981,6 +993,8 @@ const ArticlesPage: React.FC = () => {
               ? 'Daily News'
               : f === 'Google Docs'
               ? 'Google Docs'
+              : f === 'Richmond News'
+              ? 'Richmond News'
               : 'PDF'}
           </button>
         ))}
