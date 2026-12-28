@@ -99,6 +99,12 @@ const VIDEOS: VideoEntry[] = [
     title: 'For Grandma and Grandpa - The Miyazaki Legacy Project',
     description: 'This documentary talks about my grandparents experiences as children during the internment of Japanese Canadians during WWII. Interviews were recorded during the Tomoshibi Bus Tour in July 2025. ',
   },
+    {
+    source: 'youtube',
+    embedId: 'idtvBI8Px5M',
+    title: 'Mayne Island: Japanese Canadian Legacies Project',
+    description: 'On August 16, community members, local historians, First Nations elders, and descendants of early Japanese Canadian pioneers gathered on Mayne Island to celebrate the grand opening of the Mayne Island Japanese Canadian Legacies Project. Before 1942, Japanese Canadians—many originally from Japan’s Tottori prefecture—made up roughly one-third of Mayne Island’s population. Affectionately calling the island "Gon Island" after Gontaro Kadonaga, the first Japanese settler to purchase land there in 1901, these families built a thriving agricultural and fishing community. They operated acres of greenhouses, harvested seafood and kelp, and created a self-sustaining life until the Canadian government’s forced removal and internment stripped them of their homes, land, and livelihoods.',
+  },
 ];
 
 type MediaFilter = 'all' | 'nikkei' | 'greenwood' | 'internment' | 'asahi' /*| 'veterans'*/;
@@ -114,7 +120,7 @@ const FILTER_BUTTONS: { key: MediaFilter; label: string }[] = [
 
 const NIKKEI_IDS = new Set(['0SerwWKTJPE', '1pWmTIX4NCM', 'DMTpp-iBr6a']);
 const GREENWOOD_IDS = new Set(['dQTcfId-sbw', '12T4wjoQHaqtE5-ufzO64o6A3tDd0WhWA']);
-const INTERNMENT_IDS = new Set(['M3wJgU67ZP8', 'QILO0XT-0eo', 'C8TQTuMqM9g', /*'1bQvFKnd7wCt0BdgXz2d4GvoUXzsfXwKk',*/ '11852829', 'sBZutQyCEgA']);
+const INTERNMENT_IDS = new Set(['M3wJgU67ZP8', 'QILO0XT-0eo', 'C8TQTuMqM9g', /*'1bQvFKnd7wCt0BdgXz2d4GvoUXzsfXwKk',*/ '11852829', 'sBZutQyCEgA', 'idtvBI8Px5M']);
 const ASAHI_IDS = new Set(['zxBWg4zxTkQ', 'wBv-MYAf9P0']);
 // const VETERANS_IDS = new Set(['cblvugIloOc']);
 
